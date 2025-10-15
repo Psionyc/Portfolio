@@ -7,11 +7,11 @@
       "questions": [
         {
           "label": "What services do you offer?",
-          "content": "I specialize in fullstack and Web3 development, offering decentralized web applications and smart contract development. I also explore beginner videography to creatively capture unique moments."
+          "content": "I focus on fullstack and Web3 development. This includes building decentralized applications, smart contracts, and scalable backend systems. I also work on frontend design and performance optimization to deliver products that are reliable and user-friendly."
         },
         {
           "label": "Can you teach me how to make a website?",
-          "content": "While I don’t run formal courses, I’m happy to share tips, resources, and advice to help you start your own web development journey."
+          "content": "I don’t run formal courses, but I’m happy to mentor or guide you with resources if you’re starting out in web development."
         }
       ]
     },
@@ -20,19 +20,15 @@
       "questions": [
         {
           "label": "How much does a project cost?",
-          "content": "Project costs vary based on complexity, features, and development time. My fullstack and decentralized solutions typically range from $500 to $3,000."
+          "content": "Costs depend on complexity and scope. Smaller projects can be a few hundred dollars, while larger Web3 builds can run into a few thousand. Once I understand your requirements, I’ll give you a clear estimate."
         },
         {
           "label": "How does payment work for a project?",
-          "content": "I require a 40% deposit before starting a project, with the remaining 60% payable upon successful delivery. Payment options include:\n\n- Paystack invoice: A secure online payment link.\n- Cryptocurrency: I accept various cryptocurrencies.\n- Grey app: A fintech platform that allows you to receive, send, exchange, and manage multiple currencies in one app."
+          "content": "I usually request an upfront deposit to get started, with the balance due after delivery. Payment can be made through secure online platforms or cryptocurrency, depending on what’s most convenient."
         },
         {
           "label": "How long does a project take?",
-          "content": "Project timelines depend on scope and requirements. Most projects I've worked on have taken anywhere from 2 weeks to 2 months."
-        },
-        {
-          "label": "Do you offer discounts?",
-          "content": "Yes, I offer a 15% discount for students and non-profit organizations."
+          "content": "Most projects take between 2 and 8 weeks, depending on features and revisions. I’ll always set a realistic timeline before starting."
         }
       ]
     },
@@ -41,11 +37,11 @@
       "questions": [
         {
           "label": "What do you enjoy most about your work?",
-          "content": "I thrive on merging technology with creativity, building innovative decentralized solutions, and watching my ideas come to life. Every project is a chance to learn something new and push boundaries."
+          "content": "I enjoy solving technical challenges and turning ideas into working products. Building something that performs well in the real world is what motivates me most."
         },
         {
           "label": "Hobbies outside of work?",
-          "content": "I'm a passionate motor racing who loves not staying active at the gym. I also enjoy dabbling in videography to capture the excitement of races and matches and general outdoor events, even though I'm still a beginner in that area."
+          "content": "I like to stay active, explore new tech, and experiment with creative projects such as videography. I enjoy learning new skills even when I’m outside coding."
         }
       ]
     }

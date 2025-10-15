@@ -9,10 +9,11 @@
 **/.next
 **/.nuxt
 **/.output
+**/AGENTS.md
 
 # Dev files
 .data
-.env*
+
 .editorconfig
 
 # CI/CD

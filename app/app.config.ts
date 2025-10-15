@@ -8,7 +8,7 @@ export default defineAppConfig({
     job: 'Fullstack Developer',
     email: 'sione.xy@gmail.com',
     phone: '(+234) ',
-    picture: 'https://avatars.githubusercontent.com/u/102559775?v=4',
+    picture: '/profile.webp',
   },
   socials: {
     github: 'https://github.com/Psionyc',
@@ -20,7 +20,7 @@ export default defineAppConfig({
   seo: {
     title: 'Psyone: Fullstack Engineer & Web3 Innovator',
     description: 'Explore the portfolio of Psyone—a fullstack engineer building innovative Web3 solutions and creative digital experiences. Racing and football fan, gym goer, and budding videographer making tech and design run in sync.',
-    url: 'https://psyone.xyz',
+    url: 'https://psyone.dev',
   },
   ui: {
     colors: {
@@ -69,17 +69,12 @@ export default defineAppConfig({
       sizes: '180x180',
       href: '/apple-touch-icon.png',
     },
+  
     {
       rel: 'icon',
       type: 'image/png',
-      sizes: '32x32',
-      href: '/favicon-32x32.png',
-    },
-    {
-      rel: 'icon',
-      type: 'image/png',
-      sizes: '16x16',
-      href: '/favicon-16x16.png',
+      sizes: '96x96',
+      href: '/favicon-96x96.png',
     },
     {
       rel: 'manifest',

@@ -1,8 +1,11 @@
 # Stage 1: Build Stage
-FROM node:22.14.0-alpine AS build
+FROM node:22-alpine AS build
 
 WORKDIR /app
 
+ENV NODE_ENV=production
+
+# Copy package files first for better layer caching
 COPY pnpm-lock.yaml package.json ./
 
 COPY . .
@@ -10,18 +13,18 @@ COPY . .
 RUN npm install -g corepack@latest
 RUN corepack enable
 
-RUN pnpm install --frozen-lockfile --prod
+RUN pnpm install
 
 RUN pnpm run build
 
 # Stage 2: Final Stage
-FROM node:22.14.0-alpine AS final
+FROM node:22-alpine AS final
 
 WORKDIR /app
 
 COPY --from=build /app/.output .output
 
-RUN apk update && apk add --no-cache curl
+RUN apk update && apk upgrade && apk add --no-cache curl
 
 
 EXPOSE 3000

@@ -1,133 +1,133 @@
 export default defineNuxtConfig({
-  modules: [
-    '@vueuse/nuxt',
-    '@nuxt/ui',
-    '@nuxtjs/i18n',
-    '@nuxtjs/seo',
-    '@nuxt/content',
-    '@nuxt/image',
-    '@nuxt/scripts',
-  ],
+	modules: [
+		"@vueuse/nuxt",
+		"@nuxt/ui",
+		"@nuxtjs/i18n",
+		"@nuxtjs/seo",
+		"@nuxt/content",
+		"@nuxt/image",
+		"@nuxt/scripts",
+	],
 
-  imports: {
-    presets: [
-      {
-        from: 'vue-sonner',
-        imports: ['toast'],
-      },
-    ],
-  },
+	imports: {
+		presets: [
+			{
+				from: "vue-sonner",
+				imports: ["toast"],
+			},
+		],
+	},
 
-  devtools: {
-    enabled: true,
-  },
+	devtools: {
+		enabled: true,
+	},
 
-  css: ['~/assets/style/main.css'],
+	css: ["~/assets/style/main.css"],
 
-  site: {
-    url: 'https://psyone.xyz',
-    defaultLocale: 'en',
-    indexable: true,
-  },
+	site: {
+		url: "https://psyone.dev",
+		defaultLocale: "en",
+		indexable: true,
+	},
 
-  colorMode: {
-    preference: 'dark',
-    fallback: 'dark',
-  },
+	colorMode: {
+		preference: "dark",
+		fallback: "dark",
+	},
 
-  content: {
-    renderer: {
-      anchorLinks: false,
-    },
-    preview: {
-      api: 'https://api.nuxt.studio',
-      dev: true,
-    },
-  },
+	content: {
+		renderer: {
+			anchorLinks: false,
+		},
+		preview: {
+			api: "https://api.nuxt.studio",
+			dev: true,
+		},
+	},
 
-  mdc: {
-    highlight: {
-      theme: {
-        dark: 'github-dark',
-        default: 'github-dark',
-        light: 'github-light',
-      },
-    },
-  },
+	mdc: {
+		highlight: {
+			theme: {
+				dark: "github-dark",
+				default: "github-dark",
+				light: "github-light",
+			},
+		},
+	},
 
-  runtimeConfig: {
-    public: {
-      resend: true,
-    },
-  },
+	runtimeConfig: {
+		public: {
+			resend: true,
+		},
+	},
 
-  routeRules: {
-    // Needed to activate preview on Nuxt Studio
-    '/': { prerender: false },
-  },
+	routeRules: {
+		// Needed to activate preview on Nuxt Studio
+		"/": { prerender: false },
+	},
 
-  future: {
-    compatibilityVersion: 4,
-  },
+	future: {
+		compatibilityVersion: 4,
+	},
 
-  experimental: {
-    viewTransition: true,
-  },
+	experimental: {
+		viewTransition: true,
+	},
 
-  compatibilityDate: '2025-01-05',
+	compatibilityDate: "2025-01-05",
 
-  nitro: {
-    experimental: {
-      websocket: true,
-    },
-    prerender: {
-      autoSubfolderIndex: false,
-      crawlLinks: true,
-      routes: ['/en'],
-    },
-  },
+	nitro: {
+		experimental: {
+			websocket: true,
+		},
+		prerender: {
+			autoSubfolderIndex: false,
+			crawlLinks: true,
+			routes: ["/en",],
+		},
+	},
 
-  hooks: {
-    'nitro:config': (config) => {
-      if (process.env.NUXT_PRIVATE_RESEND_API_KEY) {
-        config.handlers?.push({
-          method: 'post',
-          route: '/api/emails/send',
-          handler: '~~/server/emails/send.ts',
-        })
-      }
-    },
-  },
+	hooks: {
+		"nitro:config": (config) => {
+			if (process.env.NUXT_PRIVATE_RESEND_API_KEY) {
+				config.handlers?.push({
+					method: "post",
+					route: "/api/emails/send",
+					handler: "server/emails/send.ts",
+				});
+			}
+		},
+	},
 
-  i18n: {
-    locales: [
-      { code: 'en', name: 'English', language: 'en-US' },
-      { code: 'fr', name: 'French', language: 'fr-FR' },
-    ],
-    detectBrowserLanguage: {
-      useCookie: true,
-      cookieKey: 'i18n_redirected',
-      redirectOn: 'root',
-    },
-    strategy: 'prefix',
-    defaultLocale: 'en',
-  },
+	i18n: {
+		locales: [
+			{ code: "en", name: "English", language: "en-US" },
+			// { code: "fr", name: "French", language: "fr-FR" },
+		],
+		detectBrowserLanguage: {
+			useCookie: true,
+			cookieKey: "i18n_redirected",
+			redirectOn: "root",
+		},
+		strategy: "prefix",
+		defaultLocale: "en",
+	},
 
-  icon: {
-    customCollections: [
-      {
-        prefix: 'custom',
-        dir: './app/assets/icons',
-      },
-    ],
-    clientBundle: {
-      scan: true,
-      includeCustomCollections: true,
-    },
-    provider: 'iconify',
-  },
+	icon: {
+		customCollections: [
+			{
+				prefix: "custom",
+				dir: "./app/assets/icons",
+			},
+		],
+		clientBundle: {
+			scan: true,
+			includeCustomCollections: true,
+		},
+		provider: "iconify",
+	},
 
-  ogImage: {
-    zeroRuntime: true,
-  },
-})
+	ogImage: {
+		zeroRuntime: true,
+	},
+});

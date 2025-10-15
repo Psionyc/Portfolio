@@ -6,16 +6,6 @@
       "icon": "custom:nextjs"
     },
     {
-      "name": "Elysia",
-      "link": "https://elysia.js.org/",
-      "icon": "custom:elysia"
-    },
-    {
-      "name": "Fly.io",
-      "link": "https://fly.io/",
-      "icon": "custom:flyio"
-    },
-    {
       "name": "Nuxt",
       "link": "https://nuxt.com/",
       "icon": "custom:nuxt"
@@ -26,9 +16,19 @@
       "icon": "custom:nest"
     },
     {
-      "name": "TailwindCSS",
-      "link": "https://tailwindcss.com/",
-      "icon": "custom:tailwind"
+      "name": "Elysia",
+      "link": "https://elysia.js.org/",
+      "icon": "custom:elysia"
+    },
+    {
+      "name": "Rust",
+      "link": "https://www.rust-lang.org/",
+      "icon": "custom:rust"
+    },
+    {
+      "name": "Drizzle",
+      "link": "https://orm.drizzle.team/",
+      "icon": "custom:drizzle"
     },
     {
       "name": "Prisma",
@@ -36,19 +36,29 @@
       "icon": "custom:prisma"
     },
     {
+      "name": "TailwindCSS",
+      "link": "https://tailwindcss.com/",
+      "icon": "custom:tailwind"
+    },
+    {
+      "name": "Fly.io",
+      "link": "https://fly.io/",
+      "icon": "custom:flyio"
+    },
+    {
       "name": "Vercel",
       "link": "https://vercel.com/",
       "icon": "custom:vercel"
     },
     {
-      "name": "Notion",
-      "link": "https://www.notion.so/",
-      "icon": "custom:notion"
-    },
-    {
       "name": "Figma",
       "link": "https://www.figma.com/",
       "icon": "custom:figma"
+    },
+    {
+      "name": "Notion",
+      "link": "https://www.notion.so/",
+      "icon": "custom:notion"
     }
   ]
 }
