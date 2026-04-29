@@ -6,42 +6,42 @@
       "title": "Services",
       "questions": [
         {
-          "label": "What services do you offer?",
-          "content": "I focus on fullstack and Web3 development. This includes building decentralized applications, smart contracts, and scalable backend systems. I also work on frontend design and performance optimization to deliver products that are reliable and user-friendly."
+          "label": "What services can I pay for through this website?",
+          "content": "This website is used to present and sell digital services such as fullstack development, Web3 product work, technical consulting, audits, product strategy support, and related implementation work. Every engagement is scoped before payment is requested."
         },
         {
-          "label": "Can you teach me how to make a website?",
-          "content": "I don’t run formal courses, but I’m happy to mentor or guide you with resources if you’re starting out in web development."
+          "label": "Do you start immediately after payment?",
+          "content": "Not always. Payment may secure your slot, but start dates depend on the agreed schedule, project readiness, and whether all required materials have been provided."
         }
       ]
     },
     {
-      "title": "Pricing",
+      "title": "Payments",
       "questions": [
         {
-          "label": "How much does a project cost?",
-          "content": "Costs depend on complexity and scope. Smaller projects can be a few hundred dollars, while larger Web3 builds can run into a few thousand. Once I understand your requirements, I’ll give you a clear estimate."
+          "label": "How are project payments structured?",
+          "content": "Payment terms depend on the engagement. Some smaller services may require full upfront payment, while larger projects may be split into a deposit and milestone-based payments. The exact structure is always clarified before work begins."
         },
         {
-          "label": "How does payment work for a project?",
-          "content": "I usually request an upfront deposit to get started, with the balance due after delivery. Payment can be made through secure online platforms or cryptocurrency, depending on what’s most convenient."
+          "label": "What payment methods do you accept?",
+          "content": "Accepted methods may include bank transfer, card-based invoicing, online payment links, or cryptocurrency where appropriate. Available options are shared during the booking or invoicing process."
         },
         {
-          "label": "How long does a project take?",
-          "content": "Most projects take between 2 and 8 weeks, depending on features and revisions. I’ll always set a realistic timeline before starting."
+          "label": "Do you issue refunds?",
+          "content": "Refunds depend on the stage of the work. Deposits and completed work are generally non-refundable, while partial refunds may be considered for work that has not started or has not been completed. See the Refund Policy page for full details."
         }
       ]
     },
     {
-      "title": "Personal",
+      "title": "Policies",
       "questions": [
         {
-          "label": "What do you enjoy most about your work?",
-          "content": "I enjoy solving technical challenges and turning ideas into working products. Building something that performs well in the real world is what motivates me most."
+          "label": "How is my personal information used?",
+          "content": "Information submitted through this website is used to respond to inquiries, manage projects, issue invoices, process payments through third-party providers, and maintain business records. It is not sold to third parties."
         },
         {
-          "label": "Hobbies outside of work?",
-          "content": "I like to stay active, explore new tech, and experiment with creative projects such as videography. I enjoy learning new skills even when I’m outside coding."
+          "label": "Where can I read your terms and privacy policy?",
+          "content": "You can review the Terms and Conditions, Refund Policy, and Privacy Policy through the footer links on this website before making a payment or submitting a request."
         }
       ]
     }

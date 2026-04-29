@@ -40,8 +40,8 @@ export default defineNuxtConfig({
 			anchorLinks: false,
 		},
 		preview: {
-			api: "https://api.nuxt.studio",
-			dev: true,
+			// api: "https://api.nuxt.studio",
+			// dev: true,
 		},
 	},
 
@@ -77,8 +77,9 @@ export default defineNuxtConfig({
 	compatibilityDate: "2025-01-05",
 
 	nitro: {
+	
 		experimental: {
-			websocket: true,
+			// websocket: true,
 		},
 		prerender: {
 			autoSubfolderIndex: false,

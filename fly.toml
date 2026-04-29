@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for psyone on 2025-04-11T17:50:38+01:00
+# fly.toml app configuration file generated for psyone-dev on 2026-04-28T15:14:04+01:00
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'psyone'
+app = 'psyone-dev'
 primary_region = 'ams'
 
 [build]
@@ -20,3 +20,4 @@ primary_region = 'ams'
   memory = '512mb'
   cpu_kind = 'shared'
   cpus = 1
+  memory_mb = 512

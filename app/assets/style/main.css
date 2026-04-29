@@ -118,8 +118,12 @@ html, body, #__nuxt, #__layout {
     @apply text-neutral-900 dark:text-neutral-100 font-[500];
   }
 
-  ul, ol {
-    @apply mb-4 mt-4 pl-6;
+  ul {
+    @apply mb-4 mt-4 list-disc pl-6;
+  }
+
+  ol {
+    @apply mb-4 mt-4 list-decimal pl-6;
   }
 
   li {
@@ -145,4 +149,28 @@ html, body, #__nuxt, #__layout {
   figcaption {
     @apply text-sm text-neutral-500 dark:text-neutral-400 mt-2;
   }
+}
+
+.legal-writing {
+  @apply font-newsreader italic text-lg leading-9 text-neutral-300/85;
+
+  h2 {
+    @apply font-newsreader italic text-2xl sm:text-3xl text-zinc-100 mb-5 mt-12;
+  }
+
+  h3 {
+    @apply font-newsreader italic text-xl sm:text-2xl text-zinc-200 mb-4 mt-8;
+  }
+
+  p {
+    @apply mb-5;
+  }
+
+  li {
+    @apply mb-3;
+  }
+}
+
+.legal-writing > p:first-of-type {
+  @apply text-center text-xl sm:text-2xl text-zinc-200 mb-8;
 }
