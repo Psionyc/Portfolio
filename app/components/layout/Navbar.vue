@@ -8,6 +8,8 @@ const { locale, locales } = useI18n()
 const menu = ref(false)
 const picker = ref(false)
 const header = ref<HTMLElement>()
+const menuButton = ref<HTMLButtonElement>()
+const navigation = ref<HTMLElement>()
 const nav = ['home', 'security', 'works', 'about', 'pricing'] as const
 const current = ref('home')
 const landing = computed(() => localePath('/'))
@@ -17,8 +19,22 @@ function close() {
   menu.value = false
   picker.value = false
 }
+function toggleMenu(event: MouseEvent) {
+  picker.value = false
+  menu.value = !menu.value
+  if (menu.value && event.detail === 0)
+    nextTick(() => navigation.value?.querySelector('a')?.focus())
+}
+
+function dismiss() {
+  if (menu.value)
+    menuButton.value?.focus()
+  close()
+}
+
 function outside(event: Event) {
-  if (!header.value?.contains(event.target as Node))
+  // Vue can replace the tapped SVG before the click reaches document.
+  if (header.value && !event.composedPath().includes(header.value))
     close()
 }
 function track() {
@@ -47,7 +63,7 @@ onBeforeUnmount(() => {
   <header
     ref="header"
     class="mast"
-    @keydown.esc="close"
+    @keydown.esc="dismiss"
   >
     <div class="wrap bar">
       <NuxtLinkLocale
@@ -65,6 +81,7 @@ onBeforeUnmount(() => {
       </NuxtLinkLocale>
       <nav
         id="navigation"
+        ref="navigation"
         aria-label="Main"
         :class="{ active: menu }"
       >
@@ -115,13 +132,21 @@ onBeforeUnmount(() => {
           {{ $t('navigation.contact') }} <ArrowUpRight :size="17" />
         </NuxtLinkLocale>
         <button
+          ref="menuButton"
+          type="button"
           class="menu"
           aria-controls="navigation"
           :aria-expanded="menu"
           aria-label="Toggle navigation"
-          @click="menu = !menu; picker = false"
+          @click="toggleMenu"
         >
-          <X v-if="menu" /><Menu v-else />
+          <X
+            v-if="menu"
+            aria-hidden="true"
+          /><Menu
+            v-else
+            aria-hidden="true"
+          />
         </button>
       </div>
     </div>

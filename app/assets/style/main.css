@@ -127,10 +127,12 @@ h2 { font-size: clamp(26px, 2.3vw, 32px); letter-spacing: -.047em; line-height: 
 }
 @media(max-width: 860px) {
   .bar { height: 66px; }
-  .menu { display: block; color: var(--ink); }
+  .menu { display: grid; place-items: center; width: 44px; height: 44px; margin: 0 -10px; color: var(--ink); touch-action: manipulation; }
+  .menu svg { pointer-events: none; }
   nav { display: none; position: absolute; top: 100%; width: 100%; height: auto; left: 0; background: var(--base); padding: 14px 5% 20px; border-bottom: 1px solid var(--line); }
-  nav.active { display: grid; gap: 0; }
-  nav a { width: fit-content; }
+  nav.active { display: grid; gap: 0; max-height: calc(100dvh - 67px); overflow-y: auto; }
+  nav a { width: 100%; min-height: 44px; }
+  nav a[aria-current]::after { width: 28px; }
   .socials { gap: 14px; }
   .platforms { gap: 14px; }
   .platform { background-position: calc(100% + 55px) center, center; }
