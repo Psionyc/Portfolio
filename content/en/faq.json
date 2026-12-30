@@ -6,8 +6,16 @@
       "title": "Services",
       "questions": [
         {
-          "label": "What services can I pay for through this website?",
-          "content": "This website is used to present and sell digital services such as fullstack development, Web3 product work, technical consulting, audits, product strategy support, and related implementation work. Every engagement is scoped before payment is requested."
+          "label": "What should I send for a smart contract review?",
+          "content": "Share the project overview, the parts you want reviewed, the planned release date and any public documentation. We can arrange a private channel for sensitive material after agreeing on the scope."
+        },
+        {
+          "label": "Where can I verify your security research?",
+          "content": "My public handle is Psyone on Immunefi and psyone on Sherlock. Both profiles are linked in the security research section. My track record also links to individual audit competitions."
+        },
+        {
+          "label": "Can you work with a team outside Nigeria?",
+          "content": "Yes. I work remotely from Nigeria on West Africa Time (UTC+1). Let me know your time zone, preferred meeting hours and currency when you get in touch."
         },
         {
           "label": "Do you start immediately after payment?",

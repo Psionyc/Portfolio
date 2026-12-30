@@ -1,21 +1,21 @@
-# Versioning
-.git
-.gitignore
-.github
-
-# Dependencies
-**/node_modules
-**/dist
-**/.next
-**/.nuxt
-**/.output
-**/AGENTS.md
-
-# Dev files
-.data
-
-.editorconfig
-
-# CI/CD
-.gitlab-ci.yml
-.circleci
+**
+!app/
+!app/**
+!content/
+!content/**
+!i18n/
+!i18n/**
+!public/
+!public/**
+!server/
+!server/**
+!shared/
+!shared/**
+!package.json
+!pnpm-lock.yaml
+!.npmrc
+!nuxt.config.ts
+!content.config.ts
+!tsconfig.json
+**/.env*
+**/*.log

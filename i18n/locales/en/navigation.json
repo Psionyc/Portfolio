@@ -1,8 +1,9 @@
 {
   "home": "Home",
-  "works": "Works",
-  "writing": "Writing",
-  "stack": "Stack",
+  "security": "Security",
+  "works": "Projects",
   "about": "About",
-  "contact": "Contact"
+  "pricing": "Pricing",
+  "writing": "Writing",
+  "contact": "Let’s talk"
 }

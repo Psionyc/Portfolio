@@ -1,75 +1,161 @@
+<script setup lang="ts">
+import { ArrowDown, ArrowUpRight, Download } from '@lucide/vue'
+
+const { profile } = useAppConfig()
+const formatter = new Intl.DateTimeFormat('en-NG', { timeZone: 'Africa/Lagos', hour: '2-digit', minute: '2-digit', hour12: false })
+const clock = useState('lagos-time', () => formatter.format(new Date()))
+let timer: ReturnType<typeof setInterval>
+onMounted(() => {
+  timer = setInterval(() => clock.value = formatter.format(new Date()), 15000)
+})
+onBeforeUnmount(() => clearInterval(timer))
+</script>
+
 <template>
-  <section class="relative pt-12">
-    <!-- grid -->
-    <div class="pointer-events-none absolute inset-0 bg-center bg-grid-white/10 bg-grid-16 [mask-image:radial-gradient(white,transparent_85%)]" />
-
-    <div class="relative mx-auto flex max-w-7xl flex-col justify-center gap-4 px-4 py-8 sm:px-6 lg:px-8 lg:py-16">
-      <!-- spotlight -->
-      <div
-        class="absolute -top-8 left-1/2 size-72 -translate-x-1/2 rounded-full bg-white/25 blur-[120px] lg:-top-8 lg:size-[32rem] lg:blur-[200px]"
-      />
-
-      <!-- profile picture -->
-      <HomeProfilePicture />
-
-      <div class="z-20 flex flex-col items-center justify-center">
-        <!-- title -->
-        <div
-          class="font-geist"
-          style="--stagger: 1; --delay: 10ms"
-          data-animate
-        >
-          <h1 class="mx-auto font-medium text-center text-pretty bg-gradient-to-b from-white/90 to-white/30 bg-clip-text text-3xl text-transparent lg:max-w-3xl lg:text-4xl">
-            <slot
-              name="hero_title"
-              mdc-unwrap="p"
-            />
+  <div class="editorial">
+    <section
+      id="home"
+      class="cover"
+    >
+      <div class="cover-inner ruled">
+        <div class="cover-info">
+          <span><i class="dot" />{{ $t('global.available') }}</span>
+          <span>{{ $t('global.country') }} &nbsp; / &nbsp; {{ clock }} WAT</span>
+        </div>
+        <div class="wordmark">
+          <div
+            class="dial"
+            aria-hidden="true"
+          />
+          <h1>
+            <span class="sr">{{ profile.name }}, known as Psyone</span>
+            <span
+              class="word-left"
+              aria-hidden="true"
+            >Psy</span>
+            <span
+              class="word-right"
+              aria-hidden="true"
+            >one</span>
           </h1>
-
-          <!-- subtitle -->
-          <h2 class="mx-auto mt-4 max-w-xl text-center text-lg antialiased text-white/60">
-            <slot
-              name="hero_subtitle"
-              mdc-unwrap="p"
-            />
-          </h2>
+          <div class="portrait-print">
+            <img
+              :src="profile.picture"
+              width="1254"
+              height="1254"
+              fetchpriority="high"
+              alt="Samuel Ige in an Ionic Labs shirt"
+            >
+          </div>
         </div>
-
-        <SettingsAvailability
-          background
-          class="mt-2"
-          style="--stagger: 2"
-          data-animate
-        />
-
-        <!-- social -->
-        <HomeSocial
-          style="--stagger: 3"
-          data-animate
-        />
-
-        <!-- cta -->
-        <HomeCTA
-          style="--stagger: 4"
-          data-animate
-        />
-
-        <div
-          style="--stagger: 5"
-          data-animate
-          class="mt-12 flex w-full max-w-3xl flex-col gap-4 lg:mt-16"
-        >
-          <!-- projects -->
-          <HomeProjects />
+        <div class="cover-signature">
+          <p>{{ profile.name }}</p>
+          <h2>Security researcher <em>&amp;</em> full-stack engineer</h2>
         </div>
-
-        <Divider class="my-9" />
-
-        <HomeFaq
-          style="--stagger: 6"
-          data-animate
-        />
+        <div class="cover-links">
+          <SocialLinks />
+          <a
+            class="read-down"
+            href="#security"
+            aria-label="Scroll to security research"
+          ><ArrowDown :size="23" /></a>
+          <a
+            :href="profile.resume"
+            class="print-cv"
+            download
+          >{{ $t('global.cv') }} <Download :size="16" /></a>
+        </div>
       </div>
+    </section>
+    <section
+      id="security"
+      class="sheet"
+    >
+      <div class="ruled">
+        <div class="statement">
+          <span aria-hidden="true">(</span>
+          <slot name="intro" />
+          <span aria-hidden="true">)</span>
+        </div>
+        <div class="issue-heading">
+          <h2>Security <em>research.</em></h2>
+          <NuxtLinkLocale to="/security">
+            View track record <ArrowUpRight :size="18" />
+          </NuxtLinkLocale>
+        </div>
+        <SecurityProfiles />
+      </div>
+    </section>
+    <section
+      id="works"
+      class="folio-section"
+    >
+      <div class="ruled">
+        <div class="issue-heading">
+          <h2>Selected <em>projects.</em></h2>
+          <NuxtLinkLocale to="/works">
+            {{ $t('global.all') }} <ArrowUpRight :size="18" />
+          </NuxtLinkLocale>
+        </div>
+        <ProjectList featured />
+      </div>
+    </section>
+    <section
+      id="about"
+      class="folio-section"
+    >
+      <div class="ruled split">
+        <div>
+          <h2>Five years <em>in code.</em></h2>
+          <p>I’ve built web products for crowdfunding, crypto trading and property investment. Today I also review the smart contracts behind DeFi products as Psyone.</p>
+          <div class="tool-row">
+            <img
+              src="../../assets/icons/nuxt.svg"
+              alt="Nuxt"
+            >
+            <img
+              src="../../assets/icons/nextjs.svg"
+              alt="Next.js"
+            >
+            <img
+              src="../../assets/icons/rust.svg"
+              alt="Rust"
+            >
+            <img
+              src="../../assets/icons/nest.svg"
+              alt="NestJS"
+            >
+            <img
+              src="../../assets/icons/tailwind.svg"
+              alt="Tailwind CSS"
+            >
+            <img
+              src="../../assets/icons/flyio.svg"
+              alt="Fly.io"
+            >
+          </div>
+          <NuxtLinkLocale to="/about">
+            {{ $t('global.more') }} <ArrowUpRight :size="18" />
+          </NuxtLinkLocale>
+        </div>
+        <ExperienceList />
+      </div>
+    </section>
+    <section
+      id="pricing"
+      class="sheet"
+    >
+      <div class="ruled">
+        <div class="issue-heading">
+          <h2>Services <em>&amp; pricing.</em></h2>
+        </div>
+        <ServiceList />
+      </div>
+    </section>
+    <div class="ruled">
+      <HomeFaq />
     </div>
-  </section>
+  </div>
 </template>
+
+<style src="../../assets/style/editorial.css"></style>

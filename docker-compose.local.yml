@@ -7,10 +7,11 @@ services:
     restart: always
     environment:
       - NUXT_PRIVATE_RESEND_API_KEY=${NUXT_PRIVATE_RESEND_API_KEY}
+      - NUXT_PRIVATE_EMAIL=${NUXT_PRIVATE_EMAIL}
     ports:
       - "3000:3000"
     healthcheck:
-      test: [ "CMD", "curl", "-f", "http://localhost:3000/api/hello" ]
+      test: [ "CMD", "/usr/local/bin/bun", "-e", "process.exit((await fetch('http://127.0.0.1:3000/api/hello')).ok ? 0 : 1)" ]
       interval: 30s
       timeout: 10s
       retries: 3

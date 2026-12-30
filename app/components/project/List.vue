@@ -1,34 +1,94 @@
 <script setup lang="ts">
-import projects from '~/data/projects'
+import { ArrowUpRight, Expand, X } from '@lucide/vue'
 
-const localePath = useLocalePath()
+defineProps<{ featured?: boolean }>()
+
+interface Project {
+  image: string
+  name: string
+  link?: string
+  release: string
+  summary: string
+  archived?: boolean
+}
+const projects = Object.values(import.meta.glob<Project>('../../../content/en/projects/*.json', { eager: true, import: 'default' }))
+const preview = ref<HTMLDialogElement>()
+const selected = ref<Project>()
+
+function open(item: Project) {
+  selected.value = item
+  preview.value?.showModal()
+}
 </script>
 
 <template>
-  <div class="flex w-full flex-col gap-4">
-    <NuxtLink
-      v-for="project in projects.filter(() => project.featured)"
-      :key="project.name"
-      class="flex cursor-pointer items-center gap-2 rounded-lg px-4 py-2 hover:bg-secondary"
-      :to="project.release === 'soon' ? localePath('/') : project.link"
-      :aria-label="project.name + ' project link'"
-      :target="project.release === 'soon' ? '_self' : '_blank'"
+  <div class="projects">
+    <article
+      v-for="item in featured ? projects.slice(0, 3) : projects"
+      :key="item.name"
+      class="project"
     >
-      <span class="whitespace-nowrap">
-        {{ project.name }}
-      </span>
-      <div class="mx-2 h-[0.1px] w-full bg-muted" />
-      <span class="whitespace-nowrap text-muted">
-        {{ project.release === "soon" ? $t("global.soon") + "..." : project.release }}
-      </span>
-    </NuxtLink>
-    <div class="mt-4 flex justify-center">
       <button
-        class="btn-primary"
-        @click="useRouter().push('/works')"
+        class="preview"
+        :aria-label="'Preview ' + item.name"
+        @click="open(item)"
       >
-        {{ $t("global.see_more") }}
+        <img
+          :src="item.image"
+          :alt="item.name + ' homepage'"
+          loading="lazy"
+        >
+        <Expand :size="18" />
       </button>
-    </div>
+      <h3>
+        <button
+          v-if="item.archived || !item.link"
+          @click="open(item)"
+        >
+          {{ item.name }} <Expand :size="16" />
+        </button>
+        <a
+          v-else
+          :href="item.link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >{{ item.name }} <ArrowUpRight :size="18" /></a>
+        <span class="meta">{{ item.release }}</span>
+      </h3>
+      <p>{{ item.summary }}</p>
+    </article>
+    <dialog
+      ref="preview"
+      class="lightbox"
+      aria-labelledby="preview-title"
+      @click.self="preview?.close()"
+    >
+      <div v-if="selected">
+        <div class="heading">
+          <h3 id="preview-title">
+            {{ selected.name }}
+          </h3>
+          <button
+            aria-label="Close preview"
+            autofocus
+            @click="preview?.close()"
+          >
+            <X />
+          </button>
+        </div>
+        <img
+          :src="selected.image"
+          :alt="selected.name + ' website preview'"
+        >
+        <p>{{ selected.summary }}</p>
+        <a
+          v-if="selected.link && !selected.archived"
+          class="minor-link"
+          :href="selected.link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Visit site <ArrowUpRight :size="16" /></a>
+      </div>
+    </dialog>
   </div>
 </template>

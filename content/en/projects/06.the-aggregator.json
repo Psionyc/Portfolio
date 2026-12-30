@@ -1,7 +1,8 @@
 {
-    "name": "The Aggregator",
-    "image": "/projects/the-aggregator.webp",
-    "link": "https://agg.psyone.dev/",
-    "release": "2023",
-    "date": "2024"
-  }
+  "name": "The Aggregator",
+  "image": "/projects/the-aggregator.webp",
+  "link": "https://agg.psyone.dev/",
+  "release": "2023",
+  "date": "2024",
+  "summary": "A DeFi dashboard for token swaps, order books and portfolio management."
+}

@@ -1,20 +1,11 @@
 {
-  "title": "Contact me",
-  "description": "Let's talk about your ideas, projects or anything else",
-  "fullname": "Fullname",
-  "email": "Email",
-  "phone": "Phone",
-  "subject": "Subject of your message",
+  "fullname": "Full name",
+  "email": "Email address",
+  "subject": "Subject",
+  "phone": "Phone (optional)",
   "message": "Message",
-  "submit": "Send",
-  "disabled": "You must set your resend API key",
-  "success": "Your message has been sent successfully",
-  "error": "Oups, an error occurred while sending your message",
-  "budget": "Budget",
-  "subject_types": {
-    "project": "Talk about a project",
-    "bug": "Report a bug",
-    "question": "Ask a question",
-    "other": "Other"
-  }
+  "submit": "Send message",
+  "success": "Thanks for getting in touch. Your message has been sent.",
+  "error": "Your message could not be sent. Please email me directly or try again.",
+  "draft": "Open email draft"
 }

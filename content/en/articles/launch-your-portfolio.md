@@ -9,7 +9,7 @@ tags:
   - Development
   - Design
   - Productivity
-image: https://canvas.hrcd.fr/articles/launch-your-porfolio.jpg
+image: /articles/launch-your-porfolio.jpg
 readingTime: "5"
 ---
 

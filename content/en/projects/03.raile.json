@@ -1,7 +1,8 @@
 {
   "name": "Raile",
   "image": "/projects/raile.webp",
-  "link": "https://raile.app",
+  "archived": true,
   "release": "2025",
-  "date": "2025"
+  "date": "2025",
+  "summary": "A 2025 property investment platform for crypto holders. Archived design."
 }

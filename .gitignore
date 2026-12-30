@@ -28,3 +28,6 @@ logs
 rt_base
 
 .history
+
+.playwright-cli/
+output/

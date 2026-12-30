@@ -1,0 +1,165 @@
+@import '@fontsource-variable/newsreader/wght-italic.css';
+
+.editorial {
+  --rule: #8baec121;
+  --frame: min(91%, 1500px);
+  --display: 'Newsreader Variable', Georgia, serif;
+}
+body:has(.editorial) .bar, body:has(.editorial) footer .wrap { width: min(91%, 1500px); }
+body:has(.editorial) .mast { background: #080b10ed; }
+body:has(.editorial) nav a { font: 450 12px var(--mono); text-transform: uppercase; letter-spacing: .015em; }
+.ruled {
+  width: var(--frame);
+  margin-inline: auto;
+  position: relative;
+  border-inline: 1px solid var(--rule);
+  background: repeating-linear-gradient(to right, transparent 0 calc(25% - 1px),var(--rule) calc(25% - 1px) 25%);
+}
+.ruled::before, .ruled::after {
+  content: '';
+  height: 5px;
+  width: 100%;
+  background: repeating-linear-gradient(to right, currentColor 0 5px, transparent 5px 25%);
+  position: absolute;
+  left: -3px;
+  top: -3px;
+  color: var(--accent);
+  opacity: .7;
+  z-index: 1;
+}
+.ruled::after { left: 3px; top: auto; bottom: -3px; transform: rotate(180deg); }
+.cover { overflow: hidden; }
+.cover-inner { display: grid; grid-template-rows: auto 1fr auto auto; min-height: clamp(640px, calc(96svh - 76px), 1000px); }
+.cover-info, .cover-links, .issue-heading { display: flex; align-items: center; justify-content: space-between; }
+.cover-info, .print-cv, .issue-heading a, .split a { font: 450 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.cover-info { padding: 28px 24px 0; color: #c1cfde; }
+.cover-info span, .print-cv, .issue-heading a, .split a { display: inline-flex; align-items: center; gap: 12px; }
+.wordmark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  margin: auto;
+  width: 100%;
+  height: clamp(410px, min(40vw,60svh), 680px);
+  container-type: size;
+}
+.dial {
+  position: absolute;
+  width: min(98cqh, 38cqw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg,#8da4be88 0deg .2deg,transparent .3deg 2deg);
+  mask-image: radial-gradient(circle,transparent 67.8%,#000 68%);
+  z-index: -1;
+}
+.dial::before { content: ''; position: absolute; inset: 0; background: repeating-conic-gradient(var(--accent) 0deg .55deg,transparent .55deg 30deg); }
+.wordmark h1 {
+  display: grid;
+  grid-template-columns: 1fr min(98cqh, 38cqw) 1fr;
+  width: 100%;
+  font-size: min(14.5cqw, 32cqh);
+  font-weight: 560;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: -.082em;
+  white-space: nowrap;
+}
+.word-left { text-align: right; padding-right: .18em; }
+.word-right { grid-column: 3; padding-left: .07em; }
+.portrait-print { position: absolute; width: min(89cqh, 34.5cqw); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: #0c1d30; box-shadow: 0 0 0 1px #50dfff24, 0 0 48px #002f5238; }
+.portrait-print img { width: 100%; height: 100%; object-fit: cover; }
+.cover-signature { position: relative; text-align: center; padding: 0 12px; }
+.cover-signature p { font-size: clamp(28px,2.9vw,46px); line-height: 1.1; font-weight: 540; letter-spacing: -.05em; color: white; }
+.cover-signature h2 { color: var(--muted); font-size: clamp(17px,1.5vw,26px); font-weight: 420; letter-spacing: -.02em; margin-top: 9px; }
+.editorial em { font: italic 390 1.07em/1 var(--display); letter-spacing: -.05em; color: var(--accent); }
+.cover-links { padding: 24px; position: relative; min-height: 94px; }
+.cover-links .socials { margin: 0; }
+.read-down { position: absolute; left: 50%; margin-left: -21px; width: 42px; height: 42px; background: var(--accent); color: var(--base); border-radius: 50%; display: grid; place-content: center; }
+.read-down:hover { transform: translateY(4px); }
+.print-cv:hover, .issue-heading a:hover, .split a:hover { color: var(--accent); }
+.sheet {
+  --base: #eff4f6;
+  --ink: #0a1420;
+  --accent: #006c84;
+  --line: #c8d5db;
+  --rule: #21405815;
+  --muted: #455365;
+  background: var(--base);
+  color: var(--ink);
+}
+.statement { padding: clamp(64px,8vw,125px) 7%; display: flex; align-items: center; justify-content: space-around; border-bottom: 1px solid var(--line); }
+.statement p { font-size: clamp(30px,4vw,68px); color: var(--ink); text-align: center; line-height: 1.04; font-weight: 470; letter-spacing: -.056em; max-width: 17em; text-wrap: balance; }
+.statement > span { color: var(--accent); font: 200 clamp(90px,12vw,195px)/1 'Geist Variable',sans-serif; }
+.issue-heading { gap: 24px; margin-bottom: 44px; }
+.issue-heading h2, .split h2 { font-size: clamp(40px, 5.2vw, 86px); line-height: 1; font-weight: 470; letter-spacing: -.06em; }
+.sheet .ruled, .folio-section .ruled { padding: 7% 2%; }
+#security.sheet .ruled { padding-top: 0; }
+.statement + .issue-heading { margin-top: 7%; }
+.sheet .platforms { gap: 0; border-top: 1px solid var(--line); }
+.sheet .platform { border-radius: 0; border: none; background: transparent; padding: 36px 6% 0; }
+.sheet .platform:hover { transform: none; color: var(--accent); }
+.sheet .platform + .platform { border-left: 1px solid var(--line); }
+.sheet .platform .external { top: 45px; color: var(--accent); }
+.sheet .platform :is(p,dt) { color: var(--muted); }
+.sheet .platform dl { justify-content: space-between; max-width: 430px; }
+.sheet .platform dd { font-size: clamp(36px,4.3vw,70px); font-weight: 410; letter-spacing: -.06em; }
+.sheet .platform dl div + div { border: none; padding: 0; }
+.folio-section { border-top: 1px solid var(--line); }
+.folio-section .projects { grid-template-columns: 1.6fr 1fr 1fr; align-items: start; gap: 18px; }
+.folio-section .preview { border-radius: 0; }
+.folio-section .project:nth-child(2) { margin-top: 16%; }
+.folio-section .project:nth-child(3) { margin-top: 34%; }
+.folio-section .project h3 { margin-top: 12px; font-size: 17px; }
+.folio-section .project p { font-size: 14px; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; }
+.split p { max-width: 420px; margin-block: 22px; font-size: 18px; line-height: 1.65; }
+.split .tool-row { margin: 24px 0; }
+.split h2 em { display: block; }
+.editorial .faq { padding-inline: 2%; }
+@media(prefers-reduced-motion:no-preference) {
+  .dial { animation: tick 95s linear infinite; }
+  .portrait-print img { transition: transform .65s cubic-bezier(.2,.7,.1,1); }
+  .portrait-print:hover img { transform: scale(1.05); }
+  @keyframes tick { to { transform: rotate(1turn); } }
+}
+@media(max-width: 1000px) {
+  .cover-links .email, .cover-links .copy, .cover-links .break { display: none; }
+  .cover-inner { min-height: clamp(610px,75svh,780px); }
+  .wordmark { height: 44vw; }
+  .folio-section .projects { grid-template-columns: 1fr 1fr; }
+  .folio-section .project:first-child { grid-column: span 2; }
+  .folio-section .project:nth-child(n+2) { margin-top: 0; }
+}
+@media(max-width: 740px) {
+  .cover-inner { min-height: clamp(545px,76svh,685px); }
+  .cover-signature { margin-top: 24px; }
+  .cover-info { font-size: 10px; letter-spacing: 0; padding: 24px 10px 0; }
+  .cover-links { padding: 12px; min-height: 78px; }
+  .print-cv { font-size: 11px; letter-spacing: 0; gap: 5px; }
+  .wordmark { height: clamp(308px, 98vw, 48svh); }
+  .portrait-print { width: min(87cqw, 78cqh); }
+  .wordmark h1 { grid-template-columns: 1fr auto; font-size: min(18cqw, 18cqh); position: absolute; top: 87%; width: auto; z-index: 2; text-shadow: 0 2px 20px #040916ac; }
+  .portrait-print, .dial { margin-bottom: 10cqh; }
+  .word-left { padding-right: .025em; }
+  .word-right { padding: 0; }
+  .dial { width: min(96cqw,86cqh); }
+  .issue-heading { align-items: start; flex-direction: column; gap: 15px; margin-bottom: 25px; }
+  .statement { padding: 65px 0; }
+  .statement > span { font-size: 46px; }
+  .statement p { font-size: clamp(23px,5.6vw,34px); }
+  .statement + .issue-heading { margin-top: 48px; }
+  .sheet .platform { padding: 26px 8px; }
+  .sheet .platform .external { top: 36px; right: 10px; }
+  .sheet .platform + .platform { border-top: 1px solid var(--line); border-left: none; }
+  .folio-section .projects, .split { grid-template-columns: 1fr; gap: 34px; }
+  .folio-section .project:first-child { grid-column: auto; }
+  .sheet .ruled, .folio-section .ruled { padding: 56px 3%; }
+}
+@media(max-width: 420px) {
+  .cover-signature h2 { font-size: 15px; }
+  .cover-links .socials { gap: 10px; }
+  .cover-links .social { width: 17px; height: 17px; }
+  .print-cv { font-size: 10px; }
+  .read-down { width: 36px; height: 36px; margin-left: -18px; }
+}

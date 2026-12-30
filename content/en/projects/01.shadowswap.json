@@ -1,8 +1,9 @@
 {
-    "name": "Shadowswap",
-    "image": "/projects/shadowswap.webp",
-    "link": "https://shadowswap.xyz",
-    "release": "2023",
-    "date": "2024"
-  }
-
+  "name": "ShadowSwap",
+  "image": "/projects/shadowswap.webp",
+  "link": "https://shadowswap.xyz",
+  "release": "2023",
+  "date": "2024",
+  "summary": "A decentralised exchange interface for swapping tokens on Core Chain.",
+  "archived": true
+}

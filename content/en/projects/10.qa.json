@@ -1,7 +1,8 @@
 {
-    "name": "QA",
-    "image": "/projects/qa.webp",
-    "link": "https://qa.elijahsforce.site",
-    "release": "2025",
-    "date": "2025"
-  }
+  "name": "QA",
+  "image": "/projects/qa.webp",
+  "link": "https://qa.elijahsforce.site",
+  "release": "2025",
+  "date": "2025",
+  "summary": "A community question box for group discussions."
+}

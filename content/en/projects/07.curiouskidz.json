@@ -1,7 +1,8 @@
 {
-  "name": "CuriosKidz",
+  "name": "CuriousKidz",
   "image": "/projects/curiouskidz.webp",
   "link": "https://curiouskidz.psyone.dev",
   "release": "2023",
-  "date": "2023"
+  "date": "2023",
+  "summary": "An online learning platform for children and their parents."
 }

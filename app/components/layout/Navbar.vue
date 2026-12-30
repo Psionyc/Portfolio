@@ -1,47 +1,129 @@
-<script lang="ts" setup>
-defineProps({
-  isText: {
-    type: Boolean,
-    default: false,
-  },
-})
-
-const navigation = getNavigation('home') as Record<string, Navigation>
+<script setup lang="ts">
+import { ArrowUpRight, Check, ChevronDown, Menu, X } from '@lucide/vue'
 
 const route = useRoute()
 const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
+const { locale, locales } = useI18n()
+const menu = ref(false)
+const picker = ref(false)
+const header = ref<HTMLElement>()
+const nav = ['home', 'security', 'works', 'about', 'pricing'] as const
+const current = ref('home')
+const landing = computed(() => localePath('/'))
+const onHome = computed(() => route.path === landing.value)
+
+function close() {
+  menu.value = false
+  picker.value = false
+}
+function outside(event: Event) {
+  if (!header.value?.contains(event.target as Node))
+    close()
+}
+function track() {
+  current.value = onHome.value
+    ? nav.filter(id => (document.getElementById(id)?.getBoundingClientRect().top ?? Infinity) < 180).pop() || 'home'
+    : route.path.split('/').pop() || 'home'
+}
+watch(() => route.fullPath, () => {
+  close()
+  nextTick(track)
+})
+onMounted(() => {
+  track()
+  document.addEventListener('click', outside)
+  document.addEventListener('focusin', outside)
+  window.addEventListener('scroll', track, { passive: true })
+})
+onBeforeUnmount(() => {
+  document.removeEventListener('click', outside)
+  document.removeEventListener('focusin', outside)
+  window.removeEventListener('scroll', track)
+})
 </script>
 
 <template>
-  <div class="mx-auto my-2 flex w-full items-center justify-center">
-    <header class="rounded-full">
-      <SpotlightButton
-        rounded
-        transparent
-        :animate="false"
-        class="border border-white/10"
+  <header
+    ref="header"
+    class="mast"
+    @keydown.esc="close"
+  >
+    <div class="wrap bar">
+      <NuxtLinkLocale
+        to="/"
+        class="brand"
+        aria-label="Psyone home"
+        @click="close"
       >
-        <nav class="z-10 flex h-[50px] justify-around gap-2 p-1 transition-all duration-300 ease-in-out sm:h-[45px] sm:hover:gap-4">
-          <NuxtLink
-            v-for="item in navigation"
-            :id="item.name.toLowerCase()"
-            :key="item.name"
-            :aria-label="item.name + ' navigation link'"
-            :class="[
-              localePath(item.to) === route.path
-                ? 'border border-white/5 bg-zinc-900/10 text-white/75 shadow-2xl shadow-white/50 backdrop-blur-3xl text-shadow-sm'
-                : 'text-muted',
-            ]"
-            :to="localePath(item.to)"
-            class="flex items-center rounded-full border border-transparent px-4 py-1 transition-all duration-300 ease-in-out hover:border-white/5 hover:bg-zinc-900/50 hover:backdrop-blur-3xl sm:px-6"
+        <img
+          src="/mark.svg"
+          alt=""
+          width="34"
+          height="36"
+        >Psyone
+      </NuxtLinkLocale>
+      <nav
+        id="navigation"
+        aria-label="Main"
+        :class="{ active: menu }"
+      >
+        <a
+          v-for="id in nav"
+          :key="id"
+          :href="landing + '#' + id"
+          :aria-current="current === id ? 'location' : undefined"
+          @click="close"
+        >
+          {{ $t('navigation.' + id) }}
+        </a>
+      </nav>
+      <div class="tools">
+        <div class="locale">
+          <button
+            type="button"
+            aria-label="Choose language"
+            :aria-expanded="picker"
+            aria-controls="languages"
+            @click="picker = !picker; menu = false"
           >
-            <UIcon
-              :name="item.icon"
-              class="size-7 font-light sm:size-6"
-            />
-          </NuxtLink>
-        </nav>
-      </SpotlightButton>
-    </header>
-  </div>
+            <span :class="['flag', locale]" />{{ locale.toUpperCase() }} <ChevronDown :size="14" />
+          </button>
+          <div
+            v-show="picker"
+            id="languages"
+          >
+            <a
+              v-for="lang in locales"
+              :key="lang.code"
+              :href="switchLocalePath(lang.code)"
+              :lang="lang.language"
+              @click="close"
+            >
+              {{ lang.name }} <Check
+                v-if="lang.code === locale"
+                :size="15"
+              />
+            </a>
+          </div>
+        </div>
+        <NuxtLinkLocale
+          to="/contact"
+          class="button talk"
+          @click="close"
+        >
+          {{ $t('navigation.contact') }} <ArrowUpRight :size="17" />
+        </NuxtLinkLocale>
+        <button
+          class="menu"
+          aria-controls="navigation"
+          :aria-expanded="menu"
+          aria-label="Toggle navigation"
+          @click="menu = !menu; picker = false"
+        >
+          <X v-if="menu" /><Menu v-else />
+        </button>
+      </div>
+    </div>
+  </header>
 </template>
