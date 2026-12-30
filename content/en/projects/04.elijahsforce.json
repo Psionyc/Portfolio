@@ -1,9 +1,10 @@
 {
-  "name": "ElijahsForce",
+  "name": "Elijah’s Force",
   "image": "/projects/elijahsforce.webp",
-  "link": "https://elijahsforce.site",
+  "link": "https://elijahsforce.site/",
+  "category": "Editorial",
+  "summary": "An updated home for articles, poetry and interviews from the Writers’ Club of MFM Youth Church in Ilorin.",
+  "priority": 3,
   "release": "2025",
-  "date": "2025",
-  "summary": "A community website for MFM Region 18 in Ilorin.",
-  "archived": true
+  "date": "2026"
 }

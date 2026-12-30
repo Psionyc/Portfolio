@@ -2,19 +2,19 @@
 
 > Security researcher and full-stack engineer working remotely from Nigeria, West Africa Time (UTC+1).
 
-Samuel Ige reviews smart contracts and builds web applications. His engineering work covers decentralised finance, crowdfunding, property technology, online retail and education. His public security research is published under the handle Psyone.
+Samuel Ige reviews smart contracts and builds web applications. His engineering work covers decentralised finance, crowdfunding, property technology, online retail and education. He works under the handle Psyone.
 
 ## Research and experience
 
-- [Security research](https://psyone.dev/security) includes audit competition placements for Plether, ENS, Metric, Tare and the XRPL Lending Protocol.
-- [Immunefi profile](https://immunefi.com/profile/Psyone/) lists current bug bounty and audit competition reports by severity.
-- [Sherlock profile](https://audits.sherlock.xyz/watson/psyone) lists contest placements. It also includes some Immunefi results.
+- [Security research](https://psyone.dev/security) features public project information for Plether, ENS, Metric, Tare and the XRPL Lending Protocol.
+- [Immunefi profile](https://immunefi.com/profile/Psyone/)
+- [Sherlock profile](https://audits.sherlock.xyz/watson/psyone)
 - [Experience](https://psyone.dev/about) covers web development at ShadowSwap, technical leadership at The Aggregator and full-stack engineering at Overfunded.
 - [CV in PDF](https://psyone.dev/Samuel-Ige-Resume.pdf) contains a one-page professional summary.
 
 ## Projects and services
 
-- [Project gallery](https://psyone.dev/works) includes ShadowSwap, Luxe Scentory, Raile, ElijahsForce, Walkfit, The Aggregator, CuriousKidz, Overfunded, Netrepeneurs and QA.
+- [Project gallery](https://psyone.dev/works) includes Scripture Space, Love, Lies & Ledger, Elijah’s Force, Fusion Workhub, ShadowSwap, Luxe Scentory, Raile, Walkfit, The Aggregator, CuriousKidz, Overfunded, Netrepeneurs and QA.
 - [Services and pricing](https://psyone.dev/#pricing) gives starting prices in Nigerian naira for technical consultations, business websites and full-stack applications. Smart contract reviews are scoped individually.
 - [Contact](https://psyone.dev/contact) or email psyone@psyone.dev for work enquiries, collaborations and engineering opportunities.
 - [GitHub](https://github.com/Psionyc)

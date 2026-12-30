@@ -80,7 +80,7 @@ onBeforeUnmount(() => clearInterval(timer))
         <div class="issue-heading">
           <h2>Security <em>research.</em></h2>
           <NuxtLinkLocale to="/security">
-            View track record <ArrowUpRight :size="18" />
+            {{ $t('global.track') }} <ArrowUpRight :size="18" />
           </NuxtLinkLocale>
         </div>
         <SecurityProfiles />

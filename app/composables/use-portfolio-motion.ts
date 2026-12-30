@@ -45,7 +45,6 @@ export function usePortfolioMotion() {
         ['.cover-signature', 'translateY(14px)', 0.20],
         ['.cover-links', 'translateY(10px)', 0.26],
         ['.research-profiles', 'translateY(8px)', 0.13],
-        ['.totals', 'translateY(12px)', 0.18],
       ] as const
       for (const [selector, transform, delay] of intro) {
         const el = root.querySelector(selector)

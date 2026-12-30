@@ -7,11 +7,14 @@ interface Project {
   image: string
   name: string
   link?: string
-  release: string
+  release?: string
+  category?: string
+  priority?: number
   summary: string
   archived?: boolean
 }
 const projects = Object.values(import.meta.glob<Project>('../../../content/en/projects/*.json', { eager: true, import: 'default' }))
+  .sort((a, b) => (a.priority ?? 100) - (b.priority ?? 100))
 const preview = ref<HTMLDialogElement>()
 const selected = ref<Project>()
 
@@ -53,7 +56,7 @@ function open(item: Project) {
           target="_blank"
           rel="noopener noreferrer"
         >{{ item.name }} <ArrowUpRight :size="18" /></a>
-        <span class="meta">{{ item.release }}</span>
+        <span class="meta">{{ item.category || item.release }}</span>
       </h3>
       <p>{{ item.summary }}</p>
     </article>
