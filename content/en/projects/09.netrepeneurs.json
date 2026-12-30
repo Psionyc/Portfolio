@@ -4,5 +4,6 @@
   "link": "https://netrepeneurs.psyone.dev",
   "release": "2021",
   "date": "2021",
-  "summary": "A platform for entrepreneurs to share knowledge and find business opportunities."
+  "summary": "A platform for entrepreneurs to share knowledge and find business opportunities.",
+  "priority": 12
 }

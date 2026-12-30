@@ -45,6 +45,7 @@ export function usePortfolioMotion() {
         ['.cover-signature', 'translateY(14px)', 0.20],
         ['.cover-links', 'translateY(10px)', 0.26],
         ['.research-profiles', 'translateY(8px)', 0.13],
+        ['.company-grid', 'translateY(14px)', 0.18],
       ] as const
       for (const [selector, transform, delay] of intro) {
         const el = root.querySelector(selector)
@@ -66,7 +67,7 @@ export function usePortfolioMotion() {
       }
     }, { rootMargin: '0px 0px -4% 0px' })
 
-    const items = root.querySelectorAll('.block > .heading, .platform, .project, .timeline li, .service, .issue-heading, .result-link, .statement p, .tool-row, .faq h2, .split > div, .about-image')
+    const items = root.querySelectorAll('.block > .heading, .platform, .project, .timeline li, .service, .issue-heading, .company, .statement p, .tool-row, .faq h2, .split > div, .about-image')
     for (const item of items) {
       if (item.getBoundingClientRect().top >= window.innerHeight * 0.93)
         observer.observe(item)

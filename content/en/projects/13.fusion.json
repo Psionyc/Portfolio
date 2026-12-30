@@ -3,6 +3,6 @@
   "image": "/projects/fusion.webp",
   "link": "https://fusion.psyone.dev/",
   "category": "Marketplace",
-  "summary": "A freelance marketplace where clients find talent and freelancers discover jobs and manage projects.",
-  "priority": 4
+  "summary": "A freelance marketplace with a project dashboard and API for hiring talent and managing work.",
+  "priority": 2
 }

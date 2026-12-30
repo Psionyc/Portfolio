@@ -19,7 +19,7 @@ Run `pnpm lint`, `pnpm typecheck`, `pnpm test` and `pnpm build` before deploymen
 
 - Set the name, public email address and social profile links in `app/app.config.ts`.
 - Edit the page copy in `content/en/`, the project records in `content/en/projects/` and the shared locale strings in `i18n/locales/`.
-- Maintain public TVL values and the date in `app/utils/security-record.ts` and update the date displayed on both security sections. Keep all submissions private.
+- Maintain public TVL values and the date in `app/utils/security-record.ts` for both security sections. Keep all submissions private.
 - Review rates in `app/components/ServiceList.vue`. The services link directly to a prefilled enquiry form.
 - Keep `public/Samuel-Ige-Resume.pdf`, `public/og.png`, `public/psyone.webp` and `public/llms.txt` in sync with changes to the profile.
 - Motion Mini provides entrance and scroll effects. The site respects the visitor’s reduced-motion preference.
@@ -45,4 +45,4 @@ Use Fly secrets for the two contact settings. The Docker build context excludes 
 
 ## Credits
 
-Based on [Canvas](https://github.com/hugorcd/canvas) by [HugoRCD](https://github.com/HugoRCD) and contributors, under the [Apache 2.0 licence](LICENSE). The original template’s writing archive is retained. The Immunefi and Sherlock marks identify the respective public profiles.
+Based on [Canvas](https://github.com/hugorcd/canvas) by [HugoRCD](https://github.com/HugoRCD) and contributors, under the [Apache 2.0 licence](LICENSE). The original template’s writing archive is retained. Logos identify the respective platforms and projects. Sources include the official sites of Immunefi, Sherlock, Katana, Beanstalk, edgeX, TermMax, OnRe and Obyte.

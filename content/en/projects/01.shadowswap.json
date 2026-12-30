@@ -4,6 +4,7 @@
   "link": "https://shadowswap.xyz",
   "release": "2023",
   "date": "2024",
-  "summary": "A decentralised exchange interface for swapping tokens on Core Chain.",
-  "archived": true
+  "summary": "A Core Chain exchange interface for token swaps, liquidity pools, limit orders and yield farming.",
+  "archived": true,
+  "priority": 1
 }

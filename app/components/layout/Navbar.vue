@@ -53,7 +53,7 @@ onBeforeUnmount(() => {
       <NuxtLinkLocale
         to="/"
         class="brand"
-        aria-label="Psyone home"
+        aria-label="PSYONE home"
         @click="close"
       >
         <img
@@ -61,7 +61,7 @@ onBeforeUnmount(() => {
           alt=""
           width="34"
           height="36"
-        >Psyone
+        >PSYONE
       </NuxtLinkLocale>
       <nav
         id="navigation"

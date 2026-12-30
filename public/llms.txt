@@ -6,7 +6,7 @@ Samuel Ige reviews smart contracts and builds web applications. His engineering 
 
 ## Research and experience
 
-- [Security research](https://psyone.dev/security) features public project information for Plether, ENS, Metric, Tare and the XRPL Lending Protocol.
+- [Security research](https://psyone.dev/security) features Katana, Beanstalk, edgeX, TermMax, OnRe and Obyte.
 - [Immunefi profile](https://immunefi.com/profile/Psyone/)
 - [Sherlock profile](https://audits.sherlock.xyz/watson/psyone)
 - [Experience](https://psyone.dev/about) covers web development at ShadowSwap, technical leadership at The Aggregator and full-stack engineering at Overfunded.
@@ -14,7 +14,7 @@ Samuel Ige reviews smart contracts and builds web applications. His engineering 
 
 ## Projects and services
 
-- [Project gallery](https://psyone.dev/works) includes Scripture Space, Love, Lies & Ledger, Elijah’s Force, Fusion Workhub, ShadowSwap, Luxe Scentory, Raile, Walkfit, The Aggregator, CuriousKidz, Overfunded, Netrepeneurs and QA.
+- [Project gallery](https://psyone.dev/works) features ShadowSwap, Fusion Workhub, The Aggregator, Elijah’s Force, Overfunded, Walkfit, Luxe Scentory, Raile, Scripture Space, Love, Lies & Ledger, CuriousKidz, Netrepeneurs, QA.
 - [Services and pricing](https://psyone.dev/#pricing) gives starting prices in Nigerian naira for technical consultations, business websites and full-stack applications. Smart contract reviews are scoped individually.
 - [Contact](https://psyone.dev/contact) or email psyone@psyone.dev for work enquiries, collaborations and engineering opportunities.
 - [GitHub](https://github.com/Psionyc)

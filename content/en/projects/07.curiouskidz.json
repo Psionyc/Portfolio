@@ -4,5 +4,6 @@
   "link": "https://curiouskidz.psyone.dev",
   "release": "2023",
   "date": "2023",
-  "summary": "An online learning platform for children and their parents."
+  "summary": "An online learning platform for children and their parents.",
+  "priority": 11
 }

@@ -4,5 +4,6 @@
   "link": "https://overfunded.psyone.dev",
   "release": "2022",
   "date": "2022",
-  "summary": "A crowdfunding application for the Fantom ecosystem."
+  "summary": "A crowdfunding application for the Fantom ecosystem.",
+  "priority": 5
 }

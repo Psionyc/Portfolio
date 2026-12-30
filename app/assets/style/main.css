@@ -56,7 +56,7 @@ p { color: var(--muted); }
   align-items: center;
 }
 .bar { justify-content: space-between; height: 76px; }
-.brand { font-size: 24px; font-weight: 690; letter-spacing: -.045em; gap: 8px; }
+.brand { font-size: 22px; font-weight: 680; letter-spacing: -.032em; gap: 9px; }
 nav { gap: clamp(20px, 2.6vw, 40px); height: 100%; margin-left: 5%; }
 nav a, .tools { font-size: 14px; font-weight: 480; color: #b2bdca; }
 nav a { position: relative; padding: 12px 0; }
@@ -147,7 +147,7 @@ h2 { font-size: clamp(26px, 2.3vw, 32px); letter-spacing: -.047em; line-height: 
   .heading h2 svg { width: 22px; height: 22px; }
   .minor-link { font-size: 13px; gap: 4px; }
   .talk { padding: 0 11px; font-size: 13px; height: 36px; }
-  .brand { font-size: 21px; gap: 5px; }
+  .brand { font-size: 18px; gap: 6px; }
   .brand img { width: 28px; height: 31px; }
   .tools { gap: 12px; }
   #languages { right: -50px; }
@@ -167,6 +167,7 @@ h2 { font-size: clamp(26px, 2.3vw, 32px); letter-spacing: -.047em; line-height: 
   .heading .minor-link { font-size: 12px; }
 }
 @media(max-width: 385px) {
+  .brand { font-size: 16px; gap: 4px; }
   .tools { gap: 9px; }
   .talk svg, .heading h2 svg, .flag { display: none; }
   .platform { padding: 17px 15px; }
