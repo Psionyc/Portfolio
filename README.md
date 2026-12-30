@@ -19,7 +19,7 @@ Run `pnpm lint`, `pnpm typecheck`, `pnpm test` and `pnpm build` before deploymen
 
 - Set the name, public email address and social profile links in `app/app.config.ts`.
 - Edit the page copy in `content/en/`, the project records in `content/en/projects/` and the shared locale strings in `i18n/locales/`.
-- Update `app/components/SecurityProfiles.vue` and `app/components/content/Security.vue` together when recording new public results. Sherlock shows some Immunefi competitions too. Avoid adding their totals together.
+- Record public results once in `app/utils/security-record.ts` for the homepage and security page. Update the snapshot date in `app/components/content/Security.vue`. Sherlock shows some Immunefi competitions too. Avoid adding their totals together.
 - Review rates in `app/components/ServiceList.vue`. The services link directly to a prefilled enquiry form.
 - Keep `public/Samuel-Ige-Resume.pdf`, `public/og.png`, `public/psyone.webp` and `public/llms.txt` in sync with changes to the profile.
 - Motion Mini provides entrance and scroll effects. The site respects the visitor’s reduced-motion preference.

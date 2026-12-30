@@ -20,13 +20,9 @@
 .stack a { display: flex; align-items: center; gap: 10px; background: var(--panel); padding: 14px; border-radius: 10px; }
 .stack a:hover { background: #1d2734; }
 .stack img { object-fit: contain; }
-.record { max-width: 800px; }
-.record h2 { margin: 48px 0 18px; }
-.record p { margin-bottom: 24px; font-size: 17px; line-height: 1.75; }
-.record-row, .service { display: grid; grid-template-columns: 2fr 1fr 1fr auto; align-items: center; gap: 18px; padding: 21px 0; border-top: 1px solid var(--line); }
-.record-row span, .record-row svg, .service > svg { color: var(--muted); }
-.record-row:hover strong, .record-row:hover svg, .service:hover h3, .service:hover svg, .project h3 a:hover, .project h3 button:hover { color: var(--accent); }
-.record .note { margin-top: 25px; font-size: 14px; }
+
+.service > svg { color: var(--muted); }
+.service:hover h3, .service:hover svg, .project h3 a:hover, .project h3 button:hover { color: var(--accent); }
 .projects { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 36px 22px; }
 .preview, .project > img { display: block; width: 100%; overflow: hidden; position: relative; border: 1px solid #293141; border-radius: 13px; }
 .preview img, .project > img { width: 100%; aspect-ratio: 1.7; object-fit: cover; object-position: left top; transition: transform .4s; }
@@ -43,7 +39,7 @@
 .lightbox::backdrop { background: #000b; backdrop-filter: blur(8px); }
 body:has(dialog[open]) { overflow: hidden; }
 .services { margin-top: 25px; }
-.service { grid-template-columns: 32px 1fr auto auto; gap: 24px; padding: 24px 0; }
+.service { display: grid; grid-template-columns: 32px 1fr auto auto; gap: 24px; align-items: center; padding: 24px 0; border-top: 1px solid var(--line); }
 .service:last-child { padding-bottom: 0; }
 .service > svg:first-child { color: var(--accent); }
 .service h3 { font-size: 20px; letter-spacing: -.03em; font-weight: 550; margin-bottom: 3px; }
@@ -86,8 +82,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .service { grid-template-columns: 24px 1fr auto; gap: 10px 15px; align-items: start; }
   .service strong { grid-row: 2; grid-column: 2; color: var(--accent); }
   .service svg { margin-top: 5px; }
-  .record-row { grid-template-columns: 1fr auto 20px; gap: 4px 12px; }
-  .record-row span:first-of-type { grid-row: 2; font-size: 13px; }
   .stack a { padding: 10px; font-size: 14px; }
   .about-image { justify-self: center; }
   .footlinks, .legal { gap: 15px; font-size: 13px; }

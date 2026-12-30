@@ -1,10 +1,30 @@
 <script setup lang="ts">
 import { ArrowUpRight } from '@lucide/vue'
+import { immunefi, sherlock } from '~/utils/security-record'
 
 const { socials } = useAppConfig()
 const platforms = [
-  { name: 'Immunefi', key: 'immunefi', icon: '/immunefi.svg', label: 'Bug bounties & audit competitions', stats: [['6', 'Bounty reports'], ['14', 'Audit reports'], ['6', 'Critical']] },
-  { name: 'Sherlock', key: 'sherlock', icon: '/sherlock.svg', label: 'Smart contract audit contests', stats: [['2', 'Paid contests'], ['#17', 'Metric'], ['#47', 'Tare']] },
+  {
+    name: 'Immunefi',
+    key: 'immunefi',
+    icon: '/immunefi.svg',
+    label: 'Bug bounties & audit competitions',
+    stats: [
+      [immunefi.bounties.total, 'Bounty reports'],
+      [immunefi.audits.total, 'Audit reports'],
+      [immunefi.bounties.critical + immunefi.audits.critical, 'Critical'],
+    ],
+  },
+  {
+    name: 'Sherlock',
+    key: 'sherlock',
+    icon: '/sherlock.svg',
+    label: 'Smart contract audit contests',
+    stats: [
+      [sherlock.length, 'Paid contests'],
+      ...sherlock.map(item => ['#' + item.rank, item.name] as const),
+    ],
+  },
 ] as const
 </script>
 

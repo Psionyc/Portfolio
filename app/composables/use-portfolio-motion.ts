@@ -41,9 +41,11 @@ export function usePortfolioMotion() {
         ['.word-right', 'translateX(-18%)', 0.09],
         ['.portrait-print', 'scale(.90) translateY(12px)', 0],
         ['.cover-info', 'translateY(8px)', 0.03],
-        ['.inner h1', 'translateY(16px)', 0.08],
+        ['.inner h1, .research-intro h1', 'translateY(16px)', 0.08],
         ['.cover-signature', 'translateY(14px)', 0.20],
         ['.cover-links', 'translateY(10px)', 0.26],
+        ['.research-profiles', 'translateY(8px)', 0.13],
+        ['.totals', 'translateY(12px)', 0.18],
       ] as const
       for (const [selector, transform, delay] of intro) {
         const el = root.querySelector(selector)
@@ -65,7 +67,7 @@ export function usePortfolioMotion() {
       }
     }, { rootMargin: '0px 0px -4% 0px' })
 
-    const items = root.querySelectorAll('.block > .heading, .platform, .project, .timeline li, .service, .issue-heading, .record-row, .statement p, .tool-row, .faq h2, .split > div, .about-image')
+    const items = root.querySelectorAll('.block > .heading, .platform, .project, .timeline li, .service, .issue-heading, .result-link, .statement p, .tool-row, .faq h2, .split > div, .about-image')
     for (const item of items) {
       if (item.getBoundingClientRect().top >= window.innerHeight * 0.93)
         observer.observe(item)
