@@ -33,7 +33,7 @@ function dismiss() {
 }
 
 function outside(event: Event) {
-  // Vue can replace the tapped SVG before the click reaches document.
+  // Use the original event path even when Vue swaps the menu icon.
   if (header.value && !event.composedPath().includes(header.value))
     close()
 }
@@ -48,12 +48,12 @@ watch(() => route.fullPath, () => {
 })
 onMounted(() => {
   track()
-  document.addEventListener('click', outside)
+  document.addEventListener('pointerdown', outside, true)
   document.addEventListener('focusin', outside)
   window.addEventListener('scroll', track, { passive: true })
 })
 onBeforeUnmount(() => {
-  document.removeEventListener('click', outside)
+  document.removeEventListener('pointerdown', outside, true)
   document.removeEventListener('focusin', outside)
   window.removeEventListener('scroll', track)
 })
