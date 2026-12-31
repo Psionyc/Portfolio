@@ -14,7 +14,7 @@ Samuel Ige reviews smart contracts and builds web applications. His engineering 
 
 ## Projects and services
 
-- [Project gallery](https://psyone.dev/works) features Fusion Workhub, Scripture Space, The Aggregator, ShadowSwap, Elijah’s Force, Overfunded, Walkfit, Luxe Scentory, Raile, Love, Lies & Ledger, CuriousKidz, Netrepeneurs, QA.
+- [Project gallery](https://psyone.dev/works) features Fusion Workhub, Scripture Space, The Aggregator, ShadowSwap, Overfunded, Elijah’s Force, Walkfit, Luxe Scentory, Raile, Love, Lies & Ledger, CuriousKidz, Netrepeneurs, QA.
 - [Services and pricing](https://psyone.dev/#pricing) gives starting prices in Nigerian naira for technical consultations, business websites and full-stack applications. Smart contract reviews are scoped individually.
 - [Contact](https://psyone.dev/contact) or email psyone@psyone.dev for work enquiries, collaborations and engineering opportunities.
 - [GitHub](https://github.com/Psionyc)
