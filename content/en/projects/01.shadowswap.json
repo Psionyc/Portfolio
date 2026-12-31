@@ -1,10 +1,9 @@
 {
   "name": "ShadowSwap",
   "image": "/projects/shadowswap.webp",
-  "link": "https://shadowswap.xyz",
+  "link": "https://shadowswap.xyz/",
   "release": "2023",
   "date": "2024",
   "summary": "A Core Chain exchange interface for token swaps, liquidity pools, limit orders and yield farming.",
-  "archived": true,
-  "priority": 1
+  "priority": 3.5
 }
