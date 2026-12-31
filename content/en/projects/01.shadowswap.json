@@ -4,6 +4,6 @@
   "link": "https://shadowswap.xyz/",
   "release": "2023",
   "date": "2024",
-  "summary": "A Core Chain exchange interface for token swaps, liquidity pools, limit orders and yield farming.",
+  "summary": "A Core Chain exchange for token swaps, liquidity pools and yield farming, with a built-in token explorer.",
   "priority": 3.5
 }
