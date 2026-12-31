@@ -1,7 +1,7 @@
 {
   "name": "Overfunded",
   "image": "/projects/overfunded.webp",
-  "link": "https://overfunded.psyone.dev",
+  "link": "https://overfunded.fly.dev/",
   "release": "2022",
   "date": "2022",
   "summary": "A real estate crowdfunding demo for comparing properties and calculating ownership shares on the Fantom testnet.",
